@@ -1,0 +1,14 @@
+{
+  "name": "UCI SMS Spam Collection",
+  "source": "UCI Machine Learning Repository",
+  "source_url": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+  "download_url": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
+  "retrieval_date": "2026-12-09T07:10:57Z",
+  "filename": "sms_spam_collection.csv",
+  "raw_records": 5574,
+  "empty_or_null_removed": 0,
+  "duplicates_removed": 414,
+  "total_records": 5160,
+  "spam_records": 642,
+  "ham_records": 4518
+}

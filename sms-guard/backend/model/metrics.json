@@ -1,0 +1,49 @@
+{
+  "algorithm": "Multinomial Naive Bayes (alpha = 0.1)",
+  "vectorizer": "TF-IDF Vectorizer (unigrams + bigrams, max_features=5000)",
+  "dataset": {
+    "name": "UCI SMS Spam Collection",
+    "total": 5574,
+    "ham": 4827,
+    "spam": 747,
+    "trainSamples": 4459,
+    "testSamples": 1115,
+    "cvMeanAccuracy": 98.91
+  },
+  "metrics": {
+    "accuracy": 98.83,
+    "precision": 98.57,
+    "recall": 92.62,
+    "f1Score": 95.5,
+    "correctCount": 1102,
+    "totalTestCount": 1115
+  },
+  "confusionMatrix": {
+    "tp": 138,
+    "fn": 11,
+    "fp": 2,
+    "tn": 964,
+    "total": 1115
+  },
+  "classificationReport": {
+    "ham": {
+      "precision": 98.9,
+      "recall": 99.8,
+      "f1Score": 99.3,
+      "support": 966
+    },
+    "spam": {
+      "precision": 98.6,
+      "recall": 92.6,
+      "f1Score": 95.5,
+      "support": 149
+    },
+    "weightedAvg": {
+      "precision": 98.8,
+      "recall": 98.8,
+      "f1Score": 98.8,
+      "support": 1115
+    }
+  },
+  "trainedAt": "2026-12-09T18:07:25Z"
+}

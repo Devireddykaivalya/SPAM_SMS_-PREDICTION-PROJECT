@@ -1,0 +1,38 @@
+# Python / Backend
+venv/
+.venv/
+**/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.tmp/
+**/.tmp/
+instance/
+**/instance/
+*.db
+*.sqlite
+*.sqlite3
+*.joblib
+backend/models/*.json
+backend/dataset/*.csv
+backend/dataset/*.tsv
+backend/dataset/*.zip
+SMSSpamCollection
+
+# Node / Frontend
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+npm-debug.log*
+
+# Environment & IDE
+.env
+.env.local
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
